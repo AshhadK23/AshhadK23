@@ -31,4 +31,3 @@ I like projects where the data has to be *checked* before it can be trusted — 
 
 ### 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/ashhad-khalid-aa3ba875/) · open to conversations about data, analytics and AI-powered operations.
--->
